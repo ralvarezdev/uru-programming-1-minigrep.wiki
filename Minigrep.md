@@ -1,6 +1,8 @@
 # Menu
 ![minigrep001](https://github.com/ralvarezdev/minigrep/assets/86166683/89e5e5a4-c06f-4768-b827-30a66a9ce9ca)
 ![minigrep002](https://github.com/ralvarezdev/minigrep/assets/86166683/6ea95d5c-ae97-4522-8ecb-b541f58a994f)
+![minigrep006](https://github.com/ralvarezdev/minigrep/assets/86166683/75886c08-f007-4b12-9ade-9a6a12cf7f5b)
+
 # Changing Background and/or Foreground Color
 ![minigrep004](https://github.com/ralvarezdev/minigrep/assets/86166683/7f07a406-1c0f-4bca-97f0-76251767efc7)
 ![minigrep005](https://github.com/ralvarezdev/minigrep/assets/86166683/79b608f7-678b-4f54-83a3-42425d9fe859)
